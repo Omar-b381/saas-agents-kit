@@ -3,6 +3,23 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.4.0] — 2026-12-19
+
+### Added
+- **`scripts/sync-copilot.py`** — one source of truth across tools:
+  `.claude/` stays canonical and the VS Code Copilot format is generated
+  into `.github/` (14 `agents/*.agent.md`, 14 `prompts/*.prompt.md` with
+  `${input:...}` placeholders, 26 `skills/` in shared Agent Skills
+  format, and `muse-instructions.md`). `--check` reports drift for CI,
+  `--link` symlinks skills instead of copying, stale generated files are
+  pruned, and unmarked files in `.github/` are never touched. Pattern
+  inspired by Chops (github.com/Shpigford/chops): organize skills across
+  tools without diverging copies.
+- Constitution working agreement: edit `.claude/`, re-run sync, never
+  hand-edit generated files. `install.sh` now copies `scripts/` and
+  prints the Copilot sync step. Generated `.github/skills/` is
+  gitignored (regenerable); generated agents/prompts are committed.
+
 ## [2.3.0] — 2026-12-19
 
 ### Added

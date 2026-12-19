@@ -1,2 +1,5 @@
 .DS_Store
 *.zip
+
+# Generated Copilot skills (run scripts/sync-copilot.py)
+.github/skills/

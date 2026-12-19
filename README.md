@@ -1,4 +1,4 @@
-# SaaS Agents Kit v2.3 — نظام تشغيل هندسي لبناء SaaS
+# SaaS Agents Kit v2.4 — نظام تشغيل هندسي لبناء SaaS
 
 > **SaaS Engineering OS, not boilerplate.**
 > الحزمة دي مش قالب كود جاهز، ومش بديل عن قراراتك. دي طبقة عملية وقواعد ووكلاء وأوامر وكتب تشغيل (playbooks) بتخلي بناء منتج SaaS قابل للمراجعة والتحقق، خطوة بخطوة، وبوابات بشرية واضحة قبل أي قرار خطير.
@@ -167,6 +167,20 @@ sh install.sh /path/to/your-project
 بعد التثبيت:
 1. شغّل `/onboard` فورًا — دي خطوة إلزامية قبل أي أمر تاني. هو بيفحص المشروع وبيملأ `PROJECT.md` ببيانات حقيقية موثقة (شوف `examples/PROJECT.example.md` كمثال توضيحي فقط)، ومفيش أي أمر أو وكيل يشتغل قبل ما `PROJECT.md` يتملي: ملف فاضي أو فيه `<fill: ...>` بيجوّع الوكلاء وبيبطل المراجعات.
 2. راجع البوابات البشرية في `AGENTS.md` قبل أي قرار معمارية أو نشر أو فوترة.
+
+---
+
+## الاستخدام مع VS Code Copilot
+
+المصدر الواحد للحقيقة هو `.claude/`، ونسخة Copilot بتتولد منه:
+
+```sh
+python3 scripts/sync-copilot.py          # توليد .github/ من .claude/
+python3 scripts/sync-copilot.py --check  # كشف أي انحراف (لـCI)
+python3 scripts/sync-copilot.py --link   # ربط الـskills بـsymlinks بدل النسخ
+```
+
+بيتولد: `.github/agents/*.agent.md` (14 وكيل)، `.github/prompts/*.prompt.md` (14 أمر بتتنادى بـ`/` في Copilot Chat)، `.github/skills/` (الـ26 skill بنفس صيغة Agent Skills)، و`.github/muse-instructions.md`. ما تعدّلش الملفات المتولدة بإيدك — عدّل `.claude/` وشغّل المزامنة.
 
 ---
 

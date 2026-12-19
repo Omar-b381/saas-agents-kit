@@ -1,5 +1,5 @@
 #!/bin/sh
-# SaaS Agents Kit v2.3 installer.
+# SaaS Agents Kit v2.4 installer.
 # Copies the kit into a target project directory.
 # Refuses to overwrite ANY existing file: every destination is checked
 # first, and if any conflict exists the script aborts listing them all
@@ -34,7 +34,7 @@ fi
 
 # Items to copy, relative to the kit root. Directories are copied
 # recursively; every file inside them is conflict-checked individually.
-ITEMS=".claude AGENTS.md CLAUDE.md PROJECT.md docs THIRD_PARTY THIRD_PARTY_NOTICES.md"
+ITEMS=".claude AGENTS.md CLAUDE.md PROJECT.md docs scripts THIRD_PARTY THIRD_PARTY_NOTICES.md"
 
 # --- Phase 1: collect the full list of source files and check conflicts.
 CONFLICTS=""
@@ -95,7 +95,7 @@ if [ -n "$MISSING" ]; then
     printf 'Note: not present in kit, skipped:%s\n' "$MISSING"
 fi
 
-printf '\nSaaS Agents Kit v2.3 installed into: %s\n' "$TARGET_DIR"
+printf '\nSaaS Agents Kit v2.4 installed into: %s\n' "$TARGET_DIR"
 printf '\nNext steps:\n'
 printf '  1. MANDATORY: run /onboard immediately, before any other command.\n'
 printf '     It fills PROJECT.md with verified facts (product, stack, exact\n'
@@ -105,7 +105,9 @@ printf '     No other command until PROJECT.md is filled: a blank PROJECT.md\n'
 printf '     starves the agents and invalidates reviews.\n'
 printf '  2. Run /validate before any large build: who pays, what evidence,\n'
 printf '     what are the kill criteria?\n'
-printf '  3. Human gates reminder: explicit human approval is required before\n'
+printf '  3. Using VS Code Copilot? Generate its format from the same source:\n'
+printf '       python3 scripts/sync-copilot.py   (creates .github/ agents/prompts/skills)\n'
+printf '  4. Human gates reminder: explicit human approval is required before\n'
 printf '     architecture decisions, production migrations, deploys, billing\n'
 printf '     changes, customer-data access, deletion, and spending.\n'
 printf '     No auto-merge. No auto-deploy.\n'
