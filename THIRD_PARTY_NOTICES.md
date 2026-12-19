@@ -10,6 +10,7 @@ This kit vendors and adapts open-source agent skills. Each keeps its original li
 | [plugin87/ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) © 2026 Thientan Soparat | MIT | d0ee2fa38ede | Six accessibility/i18n reference documents under `.claude/skills/ux-a11y-rtl/references/` | Wrapped by our own `SKILL.md` (the Arabic-first checklist is original). The full kit with its 52 gates is NOT included; see `docs/SKILLS.md` (optional add-ons) |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) © 2025 Paperclip AI | MIT | 580053082684 | `para-memory-files` skill | none |
 | [anthropics/skills](https://github.com/anthropics/skills) © Anthropic | Apache-2.0 | c82f95bc9d46 | 8 skills: `frontend-design`, `webapp-testing`, `mcp-builder`, `skill-creator`, `docx`, `pdf`, `pptx`, `xlsx` (each keeps its own `LICENSE.txt`) | none |
+| [mattpocock/skills](https://github.com/mattpocock/skills) © 2026 Matt Pocock | MIT | 6634aff3416b | 9 skills: `grill-with-docs`, `grill-me`, `domain-modeling`, `codebase-design`, `improve-codebase-architecture`, `prototype`, `triage`, `handoff`, `writing-for-agents` | none |
 | paperclipai/paperclip (planning guidance) | MIT | 580053082684 | Not copied. `task-decomposition` is original text informed by its plan-to-task guidance | n/a |
 
 Referenced but **not** included (install separately, see `docs/SKILLS.md`): [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0), the full XIAS kit, [andrewyng/openworker](https://github.com/andrewyng/openworker) (MIT), and the Paperclip platform.

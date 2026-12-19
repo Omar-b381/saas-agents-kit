@@ -3,6 +3,18 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.11.0] — 2026-12-19
+
+### Added
+- **9 Matt Pocock skills** vendored from
+  [mattpocock/skills](https://github.com/mattpocock/skills) at pinned
+  commit `6634aff3416b` (MIT, notice row added): `grill-with-docs`,
+  `grill-me`, `domain-modeling`, `codebase-design`,
+  `improve-codebase-architecture`, `prototype`, `triage`, `handoff`,
+  `writing-for-agents`. Duplicates of existing skills (tdd,
+  diagnosing-bugs, code-review, retro) deliberately skipped. The kit now
+  ships 43 skills across Claude Code, Copilot, and Antigravity formats.
+
 ## [2.10.0] — 2026-12-19
 
 ### Added

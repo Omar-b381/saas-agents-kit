@@ -15,6 +15,9 @@
 | Integrations | mcp-builder (build MCP servers, Python/TypeScript) | developer, architect | Anthropic |
 | Skill craft | skill-creator (create, evaluate, and improve skills with benchmarks) | maintainers | Anthropic |
 | Documents | docx, pdf, pptx, xlsx (create/edit Office and PDF files; invoices, reports, decks, sheets) | docs, data-analyst, billing | Anthropic |
+| Interrogation | grill-with-docs, grill-me (relentless pre-build questioning until the idea holds) | product, architect, lead session | Matt Pocock |
+| Domain & architecture | domain-modeling (glossary/ADR formats), codebase-design, improve-codebase-architecture (deep modules) | architect, db-engineer, tech-debt | Matt Pocock |
+| Delivery craft | prototype, triage, handoff, writing-for-agents | developer, sre, docs, maintainers | Matt Pocock |
 
 ## Optional heavy add-ons (installed separately, kept up to date by their authors)
 Install them yourself, deliberately, after checking the current version and license upstream. Nothing here is auto-installed.
