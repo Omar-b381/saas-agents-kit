@@ -3,6 +3,23 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.5.0] — 2026-12-19
+
+### Added
+- **`docs/playbooks/loop-engineering.md`** — original playbook for running
+  agents in continuous loops above the per-feature pipeline: four separated
+  functions (discover / execute / verify / state), L1 report-only → L2
+  assisted → L3 unattended graduation on a week of verified numbers,
+  pattern table (daily triage, PR babysitter, CI/dependency sweepers,
+  changelog drafter) with cadence and cost notes, written cost caps with
+  auto-stop, known failure modes with pre-designed responses, and a
+  pre-launch checklist. Human gates never graduate. Patterns inspired by
+  Loop Engineering (MIT, github.com/cobusgreyling/loop-engineering);
+  no code copied, CLI not bundled.
+- **`docs/templates/loop-state.md`** — `STATE.md` template: last run,
+  rolling track record, and written level decisions.
+- Constitution working agreement: loops graduate on evidence, gates never do.
+
 ## [2.4.0] — 2026-12-19
 
 ### Added
