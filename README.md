@@ -1,4 +1,4 @@
-# SaaS Agents Kit v2.9 — نظام تشغيل هندسي لبناء SaaS
+# SaaS Agents Kit v2.10 — نظام تشغيل هندسي لبناء SaaS
 
 > **SaaS Engineering OS, not boilerplate.**
 > الحزمة دي مش قالب كود جاهز، ومش بديل عن قراراتك. دي طبقة عملية وقواعد ووكلاء وأوامر وكتب تشغيل (playbooks) بتخلي بناء منتج SaaS قابل للمراجعة والتحقق، خطوة بخطوة، وبوابات بشرية واضحة قبل أي قرار خطير.
@@ -172,10 +172,11 @@ sh install.sh /path/to/your-project
 
 ## الاستخدام مع VS Code Copilot
 
-المصدر الواحد للحقيقة هو `.claude/`، ونسخة Copilot بتتولد منه:
+المصدر الواحد للحقيقة هو `.claude/`، ونسختا Copilot وGoogle Antigravity بيتولدوا منه (دليل Antigravity العربي: `docs/ANTIGRAVITY-AR.md`):
 
 ```sh
-python3 scripts/sync-copilot.py          # توليد .github/ من .claude/
+python3 scripts/sync-copilot.py          # توليد .github/ لـCopilot
+python3 scripts/sync-antigravity.py      # توليد .agents/ + GEMINI.md لـAntigravity
 python3 scripts/sync-copilot.py --check  # كشف أي انحراف (لـCI)
 python3 scripts/sync-copilot.py --link   # ربط الـskills بـsymlinks بدل النسخ
 ```

@@ -3,6 +3,19 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.10.0] — 2026-12-19
+
+### Added
+- **Google Antigravity format**: `scripts/sync-antigravity.py` generates
+  `.agents/` (14 custom agents, 34 skills, 14 slash workflows from the
+  commands, model-decision rules pointing at each playbook) plus
+  `GEMINI.md`, all from the `.claude/` source with `--check` drift
+  detection — same one-source pattern as the Copilot sync. `AGENTS.md`
+  (the constitution) is read by Antigravity as-is. Arabic guide at
+  `docs/ANTIGRAVITY-AR.md`; `docs/RUNTIMES.md` and install steps updated.
+  Generated skills are gitignored like Copilot's. Not yet run inside
+  Antigravity itself; first real run is the verification.
+
 ## [2.9.0] — 2026-12-19
 
 ### Added

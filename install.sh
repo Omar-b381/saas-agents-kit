@@ -1,5 +1,5 @@
 #!/bin/sh
-# SaaS Agents Kit v2.9 installer.
+# SaaS Agents Kit v2.10 installer.
 # Copies the kit into a target project directory.
 # Refuses to overwrite ANY existing file: every destination is checked
 # first, and if any conflict exists the script aborts listing them all
@@ -95,7 +95,7 @@ if [ -n "$MISSING" ]; then
     printf 'Note: not present in kit, skipped:%s\n' "$MISSING"
 fi
 
-printf '\nSaaS Agents Kit v2.9 installed into: %s\n' "$TARGET_DIR"
+printf '\nSaaS Agents Kit v2.10 installed into: %s\n' "$TARGET_DIR"
 printf '\nNext steps:\n'
 printf '  1. MANDATORY: run /onboard immediately, before any other command.\n'
 printf '     It fills PROJECT.md with verified facts (product, stack, exact\n'
@@ -105,8 +105,10 @@ printf '     No other command until PROJECT.md is filled: a blank PROJECT.md\n'
 printf '     starves the agents and invalidates reviews.\n'
 printf '  2. Run /validate before any large build: who pays, what evidence,\n'
 printf '     what are the kill criteria?\n'
-printf '  3. Using VS Code Copilot? Generate its format from the same source:\n'
-printf '       python3 scripts/sync-copilot.py   (creates .github/ agents/prompts/skills)\n'
+printf '  3. Using VS Code Copilot or Google Antigravity? Generate their formats\n'
+printf '     from the same source:\n'
+printf '       python3 scripts/sync-copilot.py      (creates .github/ agents/prompts/skills)\n'
+printf '       python3 scripts/sync-antigravity.py  (creates .agents/ + GEMINI.md)\n'
 printf '  4. Human gates reminder: explicit human approval is required before\n'
 printf '     architecture decisions, production migrations, deploys, billing\n'
 printf '     changes, customer-data access, deletion, and spending.\n'
