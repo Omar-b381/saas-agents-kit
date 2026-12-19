@@ -3,6 +3,20 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.6.0] — 2026-12-19
+
+### Added
+- **Self-healing section** in `docs/playbooks/loop-engineering.md`
+  (section 7): surgical smallest-scope edits preserving formatting,
+  structured failure data (test, file, line, exception, expected/actual)
+  feeding the next attempt, a default max-3-attempts cap with human
+  escalation, isolated sandbox verification (no network, read-only
+  filesystem, resource limits, hard timeout kill), and a ban on editing
+  tests or loosening acceptance criteria to pass. Cross-referenced from
+  `agent-guardrails.md` and the constitution. Patterns inspired by
+  AST-Healing-Coder (github.com/Hi1talib1World/langgraph-mcp-coding-assistant-project);
+  no code copied (that repo has no LICENSE file).
+
 ## [2.5.0] — 2026-12-19
 
 ### Added
