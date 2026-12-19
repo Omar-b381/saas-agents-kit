@@ -1,0 +1,91 @@
+# Changelog
+
+All notable changes to SaaS Agents Kit are documented here.
+Format follows Keep a Changelog; versions follow Semantic Versioning.
+
+## [2.1.0] — 2026-12-19
+
+Lessons from the Brand CRM trial (2026-12-19), the kit's first run
+against a real project. Four read-only checks (reviewer, security+db,
+ux/design, converge+qa+product) exposed process gaps in the kit
+itself; this release closes the ones Omar approved.
+
+### Changed
+- **`/onboard` is now mandatory.** It runs immediately after install,
+  before any other command; `install.sh` next-steps say so as step 1,
+  and the constitution's Working Agreements require every command and
+  agent to check `PROJECT.md` is filled first — `<fill: ...>`
+  placeholders mean STOP and onboard (except `/onboard` itself). In the
+  trial, agents ran against a blank `PROJECT.md`, which starves them
+  of project facts and invalidates reviews.
+- **`/converge` no-spec fallback.** With no spec, the README may serve
+  as the contract, but every item is graded `PARTIAL` at best
+  (implemented is not verified), the verdict is `NOT CONVERGED` by
+  default, and the first action item is writing the spec. `MET` is
+  never graded on code existence alone without run/test evidence.
+- **Money rule amended** (constitution, `billing`, `developer`):
+  integer minor units remain preferred end to end, but fixed-point
+  `numeric` in the database (e.g. `numeric(12,2)`, as Brand CRM uses)
+  is acceptable only if documented in `PROJECT.md` and there is zero
+  float arithmetic in client or server code — compute in minor units,
+  format only at display. Float math on money is always a finding.
+- **`qa` test floor is a headline finding.** Zero automated tests, no
+  lint, or no CI now headlines the QA report instead of footnoting it,
+  with a minimum floor before the first customer: automated
+  tenant-isolation deny-tests, `test` + `lint` scripts in
+  `PROJECT.md`, and minimal CI. Manual placeholder tests (UUID
+  substitution, never recorded as run) are unproven and graded as no
+  evidence.
+
+## [2.0.0] — SaaS Engineering OS
+
+### Added
+- **Validation gate** (`/validate`): who pays, evidence, kill criteria —
+  required before any large build.
+- **New commands:** `/lite` (small low-risk changes), `/bugfix`
+  (reproduce-first fixes), `/design-review` (RTL, accessibility,
+  anti-AI-look), `/converge` (implementation vs. spec reconciliation).
+- **Playbooks:** step-by-step operating procedures for recurring SaaS
+  work (feature, incident, release, billing change, tenant onboarding).
+- **Enforcement templates:** pull request template with evidence and
+  human-gate checklist; CI workflow template (least-privilege, no deploy
+  job) to adapt to `PROJECT.md` commands.
+- **Expanded `PROJECT.md` template:** validation evidence, tenancy/access,
+  plans/entitlements, Egypt payment considerations, design tokens,
+  environments, compliance, north star metric, never-change list.
+- **Worked example:** `examples/PROJECT.example.md` for an online-brand
+  CRM (clearly marked EXAMPLE, no real data or prices).
+- **Safe installer:** `install.sh` refuses to overwrite any existing file
+  and aborts listing conflicts before copying anything.
+- **Anti-rationalization rules** and **verification-before-completion**
+  requirements in the constitution: fresh command output or no claim.
+
+### Changed
+- **Deeper agents:** all 14 agents (product, architect, developer,
+  reviewer, qa, security, devops, sre, db-engineer, billing, ux, docs,
+  data-analyst, tech-debt) rewritten with explicit scope, inputs,
+  outputs, and limits.
+- **Read-only reviewer and security:** review and audit agents report
+  findings only; fixes return to the implementing agent and are
+  re-reviewed. Author is never final reviewer.
+- **Constitution (`AGENTS.md`)** now codifies SaaS non-negotiables:
+  tenancy with RLS + GRANTs together, entitlements single source of
+  truth, money in integer minor units, webhook idempotency + HMAC +
+  replay protection, privacy export/delete, observability with request
+  and tenant IDs, RTL logical properties.
+- **Human gates** made explicit and exhaustive: architecture, production
+  migration, deploy, billing, customer data, deletion, spending,
+  external communication, merge. No auto-merge, no auto-deploy.
+- **Defaults:** Arabic replies, English code/commits; modular monolith;
+  ADR before architecture; Arabic RTL first-class; designs must not look
+  AI-generated.
+- **Egypt payments** (Paymob/Fawry/wallets/kiosk) framed as design
+  considerations per project; tax/e-invoicing marked
+  unverified-to-confirm instead of assumed.
+
+### Notes
+- v2 is a process/rules layer (SaaS Engineering OS), not boilerplate.
+  A boilerplate layer is a possible future addition; the choice between
+  MakerKit Lite and the official `with-supabase` template remains an
+  open decision for Omar.
+- License to be chosen by Omar.
