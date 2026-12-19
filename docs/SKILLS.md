@@ -18,6 +18,7 @@
 | Interrogation | grill-with-docs, grill-me (relentless pre-build questioning until the idea holds) | product, architect, lead session | Matt Pocock |
 | Domain & architecture | domain-modeling (glossary/ADR formats), codebase-design, improve-codebase-architecture (deep modules) | architect, db-engineer, tech-debt | Matt Pocock |
 | Delivery craft | prototype, triage, handoff, writing-for-agents | developer, sre, docs, maintainers | Matt Pocock |
+| Team design | harness, harness-evolve (design domain agent teams: 6 architecture patterns, execution modes, model-tier policy, A/B verification, evolve retrospectives) | architect, product, maintainers | Harness |
 
 ## Optional heavy add-ons (installed separately, kept up to date by their authors)
 Install them yourself, deliberately, after checking the current version and license upstream. Nothing here is auto-installed.

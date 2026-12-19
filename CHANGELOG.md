@@ -3,6 +3,18 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.12.0] — 2026-12-19
+
+### Added
+- **Harness meta-skills** vendored from
+  [revfactory/harness](https://github.com/revfactory/harness) at pinned
+  commit `3d02ed34bc0b` (Apache-2.0, notice row added): `harness`
+  (design domain agent teams — 6 architecture patterns, 3 execution
+  modes, per-agent model-tier policy, traceable verification with A/B
+  skill testing) and `harness-evolve` (retrospective evolution loop;
+  upstream `evolve` renamed per upstream install guidance). The kit now
+  ships 45 skills across Claude Code, Copilot, and Antigravity formats.
+
 ## [2.11.0] — 2026-12-19
 
 ### Added
