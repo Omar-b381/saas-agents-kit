@@ -3,6 +3,21 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.7.0] — 2026-12-19
+
+### Added
+- **`docs/playbooks/security-review.md`** — security review as focused
+  parallel tasks with hypotheses (roles, official-path bypass, tenant
+  isolation, secrets, injection, webhooks, uploads) instead of a generic
+  "find vulnerabilities" prompt; unified finding schema; validate before
+  reporting (High/Critical need proof on a copy or sandbox, never
+  production; unverified items are labelled suspicion); de-duplication
+  and ranking by exploitability; share-safe evidence bundles; review
+  cadence tied to auth/roles/payments/customer-data changes. Wired into
+  the constitution, README, and the security agent. Patterns inspired by
+  open-kritt (github.com/Kritt-ai/open-kritt, AGPL-3.0); no code copied.
+  Hard rule: only code we own or are authorized in writing to test.
+
 ## [2.6.0] — 2026-12-19
 
 ### Added

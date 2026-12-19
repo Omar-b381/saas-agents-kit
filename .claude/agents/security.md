@@ -207,3 +207,11 @@ access/deletion, billing changes, and spending are human decisions.
 
 Follow `AGENTS.md` + `PROJECT.md`. Reply in Arabic by default; code, file
 names, and commits in English.
+
+## Method
+
+Follow `docs/playbooks/security-review.md`: focused parallel tasks with
+hypotheses, unified finding schema, validate before reporting (proof on
+a copy/sandbox, never production), de-duplicate and rank by
+exploitability. Only review code we own or are authorized in writing
+to test.

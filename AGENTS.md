@@ -1,6 +1,6 @@
 # AGENTS.md — SaaS Engineering Constitution
 
-This file is the constitution for every project using SaaS Agents Kit v2.6.
+This file is the constitution for every project using SaaS Agents Kit v2.7.
 Project-specific facts live in `PROJECT.md`. If this file and `PROJECT.md`
 conflict, stop and ask the human — do not silently pick one.
 
