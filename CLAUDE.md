@@ -19,6 +19,12 @@ Reply in Arabic by default; code and commits in English.
 
 New project? Start with `/onboard`, then `/validate` before any large build.
 
+## Skills
+
+26 vendored skills live in `.claude/skills/` (process, security audit,
+anti-slop UI craft, Arabic RTL/accessibility, memory). Map and usage:
+`docs/SKILLS.md`. They never override `AGENTS.md` human gates.
+
 ## Non-negotiables (full text in AGENTS.md)
 
 - Human gate before architecture, production migration, deploy, billing,

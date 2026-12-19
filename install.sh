@@ -1,5 +1,5 @@
 #!/bin/sh
-# SaaS Agents Kit v2.1 installer.
+# SaaS Agents Kit v2.2 installer.
 # Copies the kit into a target project directory.
 # Refuses to overwrite ANY existing file: every destination is checked
 # first, and if any conflict exists the script aborts listing them all
@@ -34,7 +34,7 @@ fi
 
 # Items to copy, relative to the kit root. Directories are copied
 # recursively; every file inside them is conflict-checked individually.
-ITEMS=".claude AGENTS.md CLAUDE.md PROJECT.md docs"
+ITEMS=".claude AGENTS.md CLAUDE.md PROJECT.md docs THIRD_PARTY THIRD_PARTY_NOTICES.md"
 
 # --- Phase 1: collect the full list of source files and check conflicts.
 CONFLICTS=""
@@ -95,7 +95,7 @@ if [ -n "$MISSING" ]; then
     printf 'Note: not present in kit, skipped:%s\n' "$MISSING"
 fi
 
-printf '\nSaaS Agents Kit v2.1 installed into: %s\n' "$TARGET_DIR"
+printf '\nSaaS Agents Kit v2.2 installed into: %s\n' "$TARGET_DIR"
 printf '\nNext steps:\n'
 printf '  1. MANDATORY: run /onboard immediately, before any other command.\n'
 printf '     It fills PROJECT.md with verified facts (product, stack, exact\n'

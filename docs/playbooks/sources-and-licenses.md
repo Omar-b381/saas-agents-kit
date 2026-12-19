@@ -65,3 +65,11 @@
 3. الوثائق الرسمية (Next.js/Supabase/Vercel/Stripe/Paymob) مرجع تحقق حي؛ الروابط في كل playbook.
 4. أي ادعاء قانوني/ضريبي/سعري بلا مصدر رسمي مؤرخ يبقى **UNVERIFIED — unverified-to-confirm**.
 5. ترخيص الكيت نفسه: **PolyForm Noncommercial 1.0.0** منذ 2026-12-19.
+
+## 7) Skills مدمجة فعليًا (v2.2.0 — 2026-12-19)
+
+منذ v2.2.0 الكيت بيضم 26 skill منسوخة فعليًا في `.claude/skills/` (superpowers،
+Cloudflare security-audit، anti-slop، مراجع ux-a11y-rtl، Paperclip para-memory-files)،
+كلها MIT. المرجع الملزم للمصادر والـcommits المثبتة والتعديلات هو
+`THIRD_PARTY_NOTICES.md` في جذر الكيت، ونصوص التراخيص في `THIRD_PARTY/licenses/`.
+قبل أي تحديث من upstream: راجع التغييرات والترخيص الحالي، وحدّث الـcommit المثبت.

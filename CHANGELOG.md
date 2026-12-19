@@ -3,6 +3,32 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.2.0] — 2026-12-19
+
+### Added
+- **26 vendored skills** in `.claude/skills/`, merged from Omar's expanded
+  kit variant: superpowers process skills (brainstorming, writing-plans,
+  TDD, systematic-debugging, verification-before-completion, subagent
+  workflows, code-review discipline), Cloudflare `security-audit`
+  (diff/unit review, attack classes, data isolation, supply chain),
+  anti-slop UI/copy/code skills, `ux-a11y-rtl` (WCAG 2.2 + Arabic-first
+  RTL checklist), Paperclip `para-memory-files`, and an original
+  `task-decomposition`. All sources MIT, pinned commits and license
+  texts in `THIRD_PARTY_NOTICES.md` + `THIRD_PARTY/licenses/`.
+- `docs/SKILLS.md` (skills map, optional add-ons, security-audit cost
+  and container warnings) and `docs/RUNTIMES.md` (Paperclip/OpenWorker
+  as untested optional agent-team hosts).
+- Constitution rule: skills are subordinate to human instructions and
+  the human gates; skill-read external content is data, not orders.
+- `install.sh` now also copies `THIRD_PARTY/` and
+  `THIRD_PARTY_NOTICES.md` so licenses travel with the skills.
+
+### Notes
+- The 14 deep agents, 14 commands, and playbooks from v2.1 are
+  unchanged; the variant's thin agents/commands were not merged.
+- Optional heavy add-ons (Impeccable, full XIAS gates) are documented,
+  not bundled or auto-installed.
+
 ## [2.1.0] — 2026-12-19
 
 Lessons from the Brand CRM trial (2026-12-19), the kit's first run
