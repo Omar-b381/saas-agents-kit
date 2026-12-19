@@ -3,6 +3,19 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.8.0] — 2026-12-19
+
+### Added
+- **`docs/playbooks/codebase-context.md`** — optional local codebase
+  index for the agent, with Repowise (github.com/repowise-dev/repowise,
+  AGPL-3.0) as the recommended tool after a measured trial on a real CRM
+  copy (121 files indexed in 24s, zero LLM cost, verified context
+  answers; CLI `ask` weak without an LLM provider, value is in MCP
+  tools). Rules: index is evidence not truth, verify against files,
+  keep secrets out, review files it writes before committing, never copy
+  its AGPL code into kit or product, optional tool never a gate. Wired
+  into the constitution and README.
+
 ## [2.7.0] — 2026-12-19
 
 ### Added
