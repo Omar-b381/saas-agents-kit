@@ -10,6 +10,11 @@
 | UI access & RTL | ux-a11y-rtl (WCAG 2.2, ARIA, i18n/RTL, Arabic-first checklist) | ux | XIAS refs + own |
 | Memory | para-memory-files | sre, lead session | Paperclip |
 | Meta | writing-skills, using-superpowers, diagnosing-superpowers | maintainers | superpowers |
+| Design craft | frontend-design (production-grade UI direction, complements `docs/playbooks/design-anti-ai.md`) | ux, developer | Anthropic |
+| Web testing | webapp-testing (Playwright: local apps, screenshots, browser logs) | qa, developer | Anthropic |
+| Integrations | mcp-builder (build MCP servers, Python/TypeScript) | developer, architect | Anthropic |
+| Skill craft | skill-creator (create, evaluate, and improve skills with benchmarks) | maintainers | Anthropic |
+| Documents | docx, pdf, pptx, xlsx (create/edit Office and PDF files; invoices, reports, decks, sheets) | docs, data-analyst, billing | Anthropic |
 
 ## Optional heavy add-ons (installed separately, kept up to date by their authors)
 Install them yourself, deliberately, after checking the current version and license upstream. Nothing here is auto-installed.

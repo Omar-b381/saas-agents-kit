@@ -3,6 +3,17 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.9.0] — 2026-12-19
+
+### Added
+- **8 official Anthropic skills** vendored from
+  [anthropics/skills](https://github.com/anthropics/skills) at pinned
+  commit `c82f95bc9d46` (Apache-2.0, each keeps its `LICENSE.txt`;
+  notice row added): `frontend-design`, `webapp-testing` (Playwright),
+  `mcp-builder`, `skill-creator`, and the document skills `docx`, `pdf`,
+  `pptx`, `xlsx`. The kit now ships 34 skills; `docs/SKILLS.md` maps the
+  new groups to their agents. No overlap with the existing 26.
+
 ## [2.8.0] — 2026-12-19
 
 ### Added
