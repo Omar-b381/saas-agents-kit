@@ -3,6 +3,20 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.3.0] — 2026-12-19
+
+### Added
+- **`docs/playbooks/agent-guardrails.md`** — original playbook applying
+  fail-closed scope enclaves, single-use HMAC confirmation tokens bound
+  to the exact payload, prompt-injection taint isolation, least-privilege
+  encrypted token storage, preview-and-hold with a kill switch, and
+  evidence-only audit reporting to SaaS/automation agents (sales bots,
+  Meta inboxes, multi-brand CRM). Patterns inspired by the ARES project
+  (MIT, github.com/Mafifrizi/ARES); no code copied. Includes a pre-launch
+  checklist and red-flags table.
+- Constitution working agreement: agent guardrails are enforced in code,
+  not prompts, pointing at the new playbook.
+
 ## [2.2.0] — 2026-12-19
 
 ### Added
