@@ -1,5 +1,5 @@
 #!/bin/sh
-# SaaS Agents Kit v2.12 installer.
+# SaaS Agents Kit v2.13 installer.
 # Copies the kit into a target project directory.
 # Refuses to overwrite ANY existing file: every destination is checked
 # first, and if any conflict exists the script aborts listing them all
@@ -95,7 +95,7 @@ if [ -n "$MISSING" ]; then
     printf 'Note: not present in kit, skipped:%s\n' "$MISSING"
 fi
 
-printf '\nSaaS Agents Kit v2.12 installed into: %s\n' "$TARGET_DIR"
+printf '\nSaaS Agents Kit v2.13 installed into: %s\n' "$TARGET_DIR"
 printf '\nNext steps:\n'
 printf '  1. MANDATORY: run /onboard immediately, before any other command.\n'
 printf '     It fills PROJECT.md with verified facts (product, stack, exact\n'

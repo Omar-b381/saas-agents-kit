@@ -3,6 +3,19 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.13.0] — 2026-12-20
+
+### Added
+- **Verification invariants playbook** (`docs/playbooks/verification-invariants.md`),
+  patterns adapted from
+  [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill)
+  (MIT; no code copied, tool not installed): written invariants for
+  money/stock/tenancy/roles logic, generated-input checks against an
+  independent model, planted-defect proof for every check, a check
+  ledger whose entries go stale when covered code changes, evidence-based
+  completion reports, and independent review. Wired into the constitution
+  as a non-negotiable for money/tenancy logic.
+
 ## [2.12.0] — 2026-12-19
 
 ### Added
