@@ -1,6 +1,6 @@
 # AGENTS.md — SaaS Engineering Constitution
 
-This file is the constitution for every project using SaaS Agents Kit v2.13.
+This file is the constitution for every project using SaaS Agents Kit v2.14.
 Project-specific facts live in `PROJECT.md`. If this file and `PROJECT.md`
 conflict, stop and ask the human — do not silently pick one.
 
@@ -137,6 +137,11 @@ These are not style preferences. Violating one is a defect, even if tests pass.
   tracked issue.
 - Dependencies are added deliberately: maintained, licensed compatibly,
   and necessary. Lockfiles are committed.
+- A component library (e.g. Meta Astryx, optional per
+  `docs/playbooks/design-system-options.md`) never overrides the RTL,
+  identity, or anti-AI design rules above; adoption in a project needs
+  a measured Arabic-RTL trial screen recorded in `PROJECT.md`, and its
+  CLI guide is merged by hand — it never replaces this constitution.
 - UI work matches the design system tokens in `PROJECT.md`; one-off
   colors and spacing values are defects, not creativity.
 

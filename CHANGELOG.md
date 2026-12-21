@@ -3,6 +3,20 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.14.0] — 2026-12-21
+
+### Added
+- **Design system options playbook** (`docs/playbooks/design-system-options.md`):
+  Meta [Astryx](https://github.com/meta/astryx) (MIT, Beta) as an
+  **optional** design system for dense dashboard/CRM screens on React 19 —
+  when to choose it vs shadcn/custom, a mandatory Arabic-RTL + brand-font
+  trial-screen gate with measured bundle/build impact before adoption,
+  exact version pinning while Beta, hand-merging its CLI guide so it never
+  replaces the kit constitution, theme-first customization with swizzle as
+  a documented last resort, and no mixing two systems in one screen.
+  Wired into the constitution: a component library never overrides the
+  RTL/identity/anti-AI design rules. No Astryx code vendored or installed.
+
 ## [2.13.0] — 2026-12-20
 
 ### Added
