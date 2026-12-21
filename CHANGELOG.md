@@ -3,6 +3,14 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.15.1] — 2026-12-21
+
+### Fixed
+- Vendored `app-setup` from meta/agentic-tools (same pinned commit
+  `d69127104456`, MIT): `whatsapp-business-integration` runs it to create
+  the Meta app, but v2.15.0 shipped without it, so that step had no skill
+  to run. Kit now ships 54 skills.
+
 ## [2.15.0] — 2026-12-21
 
 ### Added

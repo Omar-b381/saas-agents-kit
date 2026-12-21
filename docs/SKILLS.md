@@ -19,7 +19,7 @@
 | Domain & architecture | domain-modeling (glossary/ADR formats), codebase-design, improve-codebase-architecture (deep modules) | architect, db-engineer, tech-debt | Matt Pocock |
 | Delivery craft | prototype, triage, handoff, writing-for-agents | developer, sre, docs, maintainers | Matt Pocock |
 | Team design | harness, harness-evolve (design domain agent teams: 6 architecture patterns, execution modes, model-tier policy, A/B verification, evolve retrospectives) | architect, product, maintainers | Harness |
-| Meta platform | whatsapp-business-integration, webhook-setup, debug-webhooks, app-review-prep, compliance-check, debug-access-token, api-health, signal-doctor (official Meta skills; run through Meta MCP servers — devtools, WhatsApp Business Tools, Ads — after OAuth connect; without the MCP connection they are guidance only) | developer, devops, sre | Meta agentic-tools |
+| Meta platform | app-setup, whatsapp-business-integration, webhook-setup, debug-webhooks, app-review-prep, compliance-check, debug-access-token, api-health, signal-doctor (official Meta skills; run through Meta MCP servers — devtools, WhatsApp Business Tools, Ads — after OAuth connect; without the MCP connection they are guidance only) | developer, devops, sre | Meta agentic-tools |
 
 ## Optional heavy add-ons (installed separately, kept up to date by their authors)
 Install them yourself, deliberately, after checking the current version and license upstream. Nothing here is auto-installed.
