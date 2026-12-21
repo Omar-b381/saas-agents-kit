@@ -3,6 +3,20 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.15.0] — 2026-12-21
+
+### Added
+- **8 official Meta skills** vendored from
+  [meta/agentic-tools](https://github.com/meta/agentic-tools) (MIT, pinned
+  commit `d69127104456`, secret scan clean): `whatsapp-business-integration`,
+  `webhook-setup`, `debug-webhooks`, `app-review-prep`, `compliance-check`,
+  `debug-access-token` (token never enters agent context), `api-health`,
+  and `signal-doctor` for ads conversion tracking. They run through Meta's
+  official MCP servers (devtools, WhatsApp Business Tools, Ads) after an
+  OAuth connect; without that connection they are guidance only. Kit now
+  ships 53 skills. License and notice recorded in `THIRD_PARTY_NOTICES.md`;
+  group mapped in `docs/SKILLS.md`.
+
 ## [2.14.0] — 2026-12-21
 
 ### Added

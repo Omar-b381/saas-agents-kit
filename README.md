@@ -1,4 +1,4 @@
-# SaaS Agents Kit v2.14 — نظام تشغيل هندسي لبناء SaaS
+# SaaS Agents Kit v2.15 — نظام تشغيل هندسي لبناء SaaS
 
 > **SaaS Engineering OS, not boilerplate.**
 > الحزمة دي مش قالب كود جاهز، ومش بديل عن قراراتك. دي طبقة عملية وقواعد ووكلاء وأوامر وكتب تشغيل (playbooks) بتخلي بناء منتج SaaS قابل للمراجعة والتحقق، خطوة بخطوة، وبوابات بشرية واضحة قبل أي قرار خطير.
@@ -16,7 +16,7 @@
 - أوامر جاهزة لمسارات شغل متكررة: بداية مشروع، تحقق من فكرة، ميزة جديدة، مسار خفيف، إصلاح خطأ، مراجعة، تدقيق أمان، مراجعة تصميم، تقارب (converge)، حادثة، إصدار، مراجعة بأثر رجعي، دين تقني، ومؤشرات.
 - قوالب إنفاذ (enforcement templates): قالب Pull Request وقالب CI — قوالب فقط، تُكيَّف مع أوامر مشروعك الحقيقية قبل الاستخدام.
 - كتب تشغيل (playbooks) في `docs/playbooks/`: عزل المستأجرين وRLS، دفع مصر، تصميم ضد طابع AI، إنفاذ CI، و**حرّاس الوكلاء** (`agent-guardrails.md`): نطاق مغلق منفذ بالكود، توكنات تأكيد لمرة واحدة، وعزل حقن البرومبتات، و**هندسة الحلقات** (`loop-engineering.md`): تشغيل مستمر من تقرير فقط L1 لبدون إشراف L3 بأدلة أسبوعية وسقف تكلفة وقالب `STATE.md` وإصلاح ذاتي منضبط (تعديل جراحي، فشل منظم، سقف 3 محاولات ثم تصعيد بشري، تحقق sandbox)، و**التحقق بالثوابت** (`verification-invariants.md`): قواعد لا تنكسر لمنطق الفلوس والعزل، فحوصات بمدخلات مولّدة، وكل فحص يثبت نفسه بعطل مزروع وسجل أدلة يبقى قديمًا عند تغيير الكود، و**خيارات نظام التصميم** (`design-system-options.md`): Astryx من ميتا كخيار اختياري للوحات الكثيفة، ببوابة تجربة عربي RTL وخط هوية قبل أي اعتماد، وتثبيت إصدار لأنه Beta، ودمج دليل CLI يدويًا من غير مساس بالدستور.
-- **45 skill جاهزة** في `.claude/skills/`: منهجية superpowers (عصف ذهني، خطط، TDD، تصحيح منهجي، تحقق قبل الإعلان)، تدقيق أمان Cloudflare، مهارات anti-slop للواجهات والنصوص، قائمة `ux-a11y-rtl` العربية (WCAG 2.2 + RTL)، و8 مهارات رسمية من Anthropic (frontend-design، webapp-testing بـPlaywright، mcp-builder، skill-creator، وdocx/pdf/pptx/xlsx للمستندات)، و9 من Matt Pocock (grill-with-docs وgrill-me للاستجواب قبل البناء، domain-modeling، codebase-design، improve-codebase-architecture، prototype، triage، handoff، writing-for-agents)، ومهارتا Harness لتصميم فرق الوكلاء وتطويرها (harness وharness-evolve). كلها بتراخيصها الأصلية (MIT وApache-2.0) ونسخها المثبتة في `THIRD_PARTY_NOTICES.md`، وخريطة استخدامها في `docs/SKILLS.md`. الـskills مساعدة عملية، ولا تتجاوز بوابات `AGENTS.md` البشرية أبدًا.
+- **53 skill جاهزة** في `.claude/skills/`: منهجية superpowers (عصف ذهني، خطط، TDD، تصحيح منهجي، تحقق قبل الإعلان)، تدقيق أمان Cloudflare، مهارات anti-slop للواجهات والنصوص، قائمة `ux-a11y-rtl` العربية (WCAG 2.2 + RTL)، و8 مهارات رسمية من Anthropic (frontend-design، webapp-testing بـPlaywright، mcp-builder، skill-creator، وdocx/pdf/pptx/xlsx للمستندات)، و9 من Matt Pocock (grill-with-docs وgrill-me للاستجواب قبل البناء، domain-modeling، codebase-design، improve-codebase-architecture، prototype، triage، handoff، writing-for-agents)، ومهارتا Harness لتصميم فرق الوكلاء وتطويرها (harness وharness-evolve)، و8 مهارات رسمية من ميتا (agentic-tools: إعداد واتساب بيزنس، الويبهوكس، مراجعة التطبيق والامتثال، تشخيص التوكنات وصحة API وإشارات الإعلانات — تشتغل عبر خوادم MCP الرسمية لميتا بعد ربط OAuth). كلها بتراخيصها الأصلية (MIT وApache-2.0) ونسخها المثبتة في `THIRD_PARTY_NOTICES.md`، وخريطة استخدامها في `docs/SKILLS.md`. الـskills مساعدة عملية، ولا تتجاوز بوابات `AGENTS.md` البشرية أبدًا.
 
 **مش ده:**
 - مش boilerplate: مفيش تطبيق جاهز، مفيش قاعدة بيانات جاهزة، مفيش نظام دفع شغال.
@@ -181,7 +181,7 @@ python3 scripts/sync-copilot.py --check  # كشف أي انحراف (لـCI)
 python3 scripts/sync-copilot.py --link   # ربط الـskills بـsymlinks بدل النسخ
 ```
 
-بيتولد: `.github/agents/*.agent.md` (14 وكيل)، `.github/prompts/*.prompt.md` (14 أمر بتتنادى بـ`/` في Copilot Chat)، `.github/skills/` (الـ45 skill بنفس صيغة Agent Skills)، و`.github/muse-instructions.md`. ما تعدّلش الملفات المتولدة بإيدك — عدّل `.claude/` وشغّل المزامنة.
+بيتولد: `.github/agents/*.agent.md` (14 وكيل)، `.github/prompts/*.prompt.md` (14 أمر بتتنادى بـ`/` في Copilot Chat)، `.github/skills/` (الـ53 skill بنفس صيغة Agent Skills)، و`.github/muse-instructions.md`. ما تعدّلش الملفات المتولدة بإيدك — عدّل `.claude/` وشغّل المزامنة.
 
 ---
 
