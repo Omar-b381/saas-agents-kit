@@ -18,6 +18,7 @@
 |---|---|---|---|---|
 | Boilerplate | MakerKit Lite — https://github.com/makerkit/next-supabase-saas-kit-lite | UNVERIFIED | Adapt/دراسة بنية فقط؛ لا نسخ كود دون تحقق ترخيص | تصور وحدات SaaS و tenancy وبوابات |
 | Official template | Vercel with-supabase — https://vercel.com/templates/next.js/supabase | UNVERIFIED (تحقق من قالب/مستودع) | Adapt: نقطة بدء رسمية للمكدّس | stack-next-supabase-vercel |
+| AI-product starter | A7s Builder — https://github.com/A7s-AI/a7s-builder | MIT (verified 2026-12-22) | Reference only: Cloudflare AI-product patterns; no Arabic, no Supabase/RLS, sponsor-default providers stripped before any use | boilerplate-options |
 | Archived example | supabase-community/nextjs-subscription-payments — https://github.com/supabase-community/nextjs-subscription-payments | UNVERIFIED؛ **archived** — لا يُعتمد كأساس حي | Reject كأساس؛ دراسة تاريخية فقط | تنبيه billing: ابنِ adapter وحالاتك بنفسك |
 
 ## 3) مراجع التصميم Design

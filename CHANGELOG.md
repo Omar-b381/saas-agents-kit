@@ -3,6 +3,21 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.16.0] — 2026-12-22
+
+### Added
+- **Boilerplate options playbook** (`docs/playbooks/boilerplate-options.md`):
+  a decision matrix for the kit's open boilerplate question — MakerKit Lite
+  and Vercel `with-supabase` for Arabic Supabase SaaS, Payload for content
+  products, and [A7s Builder](https://github.com/A7s-AI/a7s-builder)
+  (MIT, Cloudflare Workers/D1/R2 AI-product starter) as reference for
+  global AI products — judged by Arabic RTL first, provable tenant
+  isolation, local payments, exit ownership, and stripping sponsor-default
+  provider steering. A7s conflicts recorded: no Arabic in its 8 languages,
+  no Supabase/Postgres/RLS, Egypt payments unaddressed, unverified
+  marketing claims. Wired into the constitution: a template's agent
+  instructions never override the kit. Nothing installed or scaffolded.
+
 ## [2.15.1] — 2026-12-21
 
 ### Fixed
