@@ -11,6 +11,7 @@
 | Memory | para-memory-files | sre, lead session | Paperclip |
 | Meta | writing-skills, using-superpowers, diagnosing-superpowers | maintainers | superpowers |
 | Design craft | frontend-design (production-grade UI direction, complements `docs/playbooks/design-anti-ai.md`) | ux, developer | Anthropic |
+| Design intelligence | ui-ux-pro-max (searchable catalog: 80 styles, 194 product palettes/reasoning profiles, 74 font pairings, 141 UX guidelines, charts, 23 stacks; Python stdlib search scripts, no network. Generated systems are proposals — brand tokens, Arabic RTL and Cairo override; pass `design-anti-ai.md` first) | ux, developer | UI UX Pro Max |
 | Web testing | webapp-testing (Playwright: local apps, screenshots, browser logs) | qa, developer | Anthropic |
 | Integrations | mcp-builder (build MCP servers, Python/TypeScript) | developer, architect | Anthropic |
 | Skill craft | skill-creator (create, evaluate, and improve skills with benchmarks) | maintainers | Anthropic |

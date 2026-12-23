@@ -3,6 +3,22 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.17.0] — 2026-12-23
+
+### Added
+- **UI UX Pro Max skill vendored** (`ui-ux-pro-max`, MIT,
+  [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+  pinned `8b5fb8cac306`): searchable design-intelligence catalog — 80 UI
+  styles, 194 product palettes and reasoning profiles, 74 font pairings,
+  141 UX guidelines, 25 chart types, 23 stack guides — with Python
+  standard-library search scripts (no network calls; secret scan clean;
+  `scripts/tests/` removed to reduce size). Kit now ships **55 skills**.
+- Constitution guard: a generated design system is a starting proposal,
+  never the identity — brand tokens in `PROJECT.md`, Arabic RTL, and the
+  project font (Cairo unless a brand guide says otherwise) override its
+  palette/typography picks, and its output passes `design-anti-ai.md`
+  before any screen is built from it.
+
 ## [2.16.0] — 2026-12-22
 
 ### Added

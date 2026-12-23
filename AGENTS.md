@@ -1,6 +1,6 @@
 # AGENTS.md — SaaS Engineering Constitution
 
-This file is the constitution for every project using SaaS Agents Kit v2.16.1.
+This file is the constitution for every project using SaaS Agents Kit v2.17.1.
 Project-specific facts live in `PROJECT.md`. If this file and `PROJECT.md`
 conflict, stop and ask the human — do not silently pick one.
 
@@ -148,6 +148,12 @@ These are not style preferences. Violating one is a defect, even if tests pass.
   identity, or anti-AI design rules above; adoption in a project needs
   a measured Arabic-RTL trial screen recorded in `PROJECT.md`, and its
   CLI guide is merged by hand — it never replaces this constitution.
+- A generated design system (e.g. the `ui-ux-pro-max` skill's catalog
+  recommendations) is a starting proposal, never the identity: brand
+  tokens in `PROJECT.md`, Arabic RTL, and the project's font (Cairo
+  unless a brand guide says otherwise) override its palette/typography
+  picks, and its output passes `design-anti-ai.md` before any screen
+  is built from it.
 - UI work matches the design system tokens in `PROJECT.md`; one-off
   colors and spacing values are defects, not creativity.
 
