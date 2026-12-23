@@ -3,6 +3,18 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.18.0] — 2026-12-23
+
+### Added
+- **`readme-writer` skill** (original, Omar's own prompt kept verbatim):
+  write a clear, professional, comprehensive project README for a mixed
+  audience — developers, hiring managers, non-technical stakeholders —
+  covering fundamentals (title, table of contents, description, problem),
+  technical details (stack and rationale, process, getting started), and
+  the storytelling layer (motivation, challenges and solutions, outcomes,
+  limitations and future work, intended use, credits and license).
+  Kit now ships **56 skills**.
+
 ## [2.17.0] — 2026-12-23
 
 ### Added

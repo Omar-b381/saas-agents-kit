@@ -15,6 +15,7 @@
 | Web testing | webapp-testing (Playwright: local apps, screenshots, browser logs) | qa, developer | Anthropic |
 | Integrations | mcp-builder (build MCP servers, Python/TypeScript) | developer, architect | Anthropic |
 | Skill craft | skill-creator (create, evaluate, and improve skills with benchmarks) | maintainers | Anthropic |
+| README writing | readme-writer (professional README for developers, hiring managers and non-technical stakeholders: fundamentals, technical details, storytelling layer — Omar's own prompt, verbatim) | docs, lead session | own |
 | Documents | docx, pdf, pptx, xlsx (create/edit Office and PDF files; invoices, reports, decks, sheets) | docs, data-analyst, billing | Anthropic |
 | Interrogation | grill-with-docs, grill-me (relentless pre-build questioning until the idea holds) | product, architect, lead session | Matt Pocock |
 | Domain & architecture | domain-modeling (glossary/ADR formats), codebase-design, improve-codebase-architecture (deep modules) | architect, db-engineer, tech-debt | Matt Pocock |
