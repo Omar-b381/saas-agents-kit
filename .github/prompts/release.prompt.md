@@ -13,7 +13,7 @@ Reply in Arabic by default; changelog and release notes in English (plus Arabic 
 ## Steps
 
 1. **Freeze the scope.** List what is in this release (commits/PRs since last release) and what is explicitly not. Anything half-finished is either finished, feature-flagged off, or removed from the release — say which.
-2. **Green check with evidence.** Delegate to `reviewer` and `qa` in parallel: full test suite run with real output, open BLOCKER findings = zero, acceptance criteria for included features met, security check on new surfaces (tenant isolation, entitlements). A red or unrun suite stops the release here.
+2. **Green check with evidence.** Delegate to `reviewer` and `qa` in parallel: full test suite run with real output, open BLOCKER findings = zero, acceptance criteria for included features met, security check on new surfaces (tenant isolation, entitlements). A red or unrun suite stops the release here. Read the acceptance register (`docs/templates/acceptance-register.md`, playbook `docs/playbooks/governed-runs.md` section 5) from the file, not from memory: every in-scope capability claim needs a row with scoped, fresh evidence; an in-scope Blocked row stops the release unless Omar removes the claim from scope in writing, and Conditional rows ship only with their condition stated wherever the capability is claimed.
 3. **Changelog + release notes.** Delegate to the `docs` agent: changelog entry (added/changed/fixed/removed, breaking changes called out), user-facing release notes in plain language, Arabic version if applicable. No invented features, metrics, or prices; only what actually shipped.
 4. **Migration order + rollback plan.** If schema/data migrations are included, delegate to `db-engineer` + `architect`: exact order (expand → migrate → contract where possible), backward compatibility with the currently-running version, estimated lock/downtime behaviour, backup taken first, and the rollback path for both code and data — including the point of no return, named honestly. Billing/plan changes list their own order relative to deploy.
 5. **Pre-flight checklist.** Env/config changes needed, feature flags and their default states, third-party webhook/config updates, monitoring/alerts for the new code, runbook updates.
@@ -22,7 +22,7 @@ Reply in Arabic by default; changelog and release notes in English (plus Arabic 
 
 ## Output contract
 
-- Release scope list, green-check evidence (real output), changelog + release notes drafts.
+- Release scope list, green-check evidence (real output), acceptance-register reading (Proven / Conditional / Blocked counts with conditions and blockers named), changelog + release notes drafts.
 - Migration order + rollback plan, or an explicit "no migrations" statement.
 - Go/no-go summary awaiting Omar's word.
 

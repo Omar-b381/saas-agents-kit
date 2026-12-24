@@ -3,6 +3,29 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.20.0] — 2026-12-24
+
+### Added
+- **Governed-runs mechanisms completed** (gap analysis of the full
+  Confluxor manual study against v2.19; original Arabic text, patterns
+  only): concurrent budget limits (tenant / run / period, one
+  reservation charged against all), paid or recipient-changing fallback
+  requires explicit documented authority as a new linked run, replay
+  semantics for operation identities (identity saved before dispatch;
+  identical replay returns the original receipt, different inputs under
+  the same identity are a rejected conflict), and a clarification
+  section — a missing decision stops the dependent work as a saved
+  question answered once by its owner, never a silent guess. Approval
+  gates now cross-reference the content-hash confirmation tokens in
+  `agent-guardrails.md` section 2.
+- **Acceptance register template** (`docs/templates/acceptance-register.md`):
+  one row per capability claim with evidence, evidence scope, explicit
+  Proven / Conditional / Blocked state, owner, evidence date, and what
+  makes the evidence stale; wired into `/release`, which reads the
+  register from the file and stops on in-scope Blocked rows. `/incident`
+  now names the query-before-retry rule for uncertain external effects,
+  and the README playbook list names governed runs.
+
 ## [2.19.0] — 2026-12-24
 
 ### Added

@@ -30,3 +30,4 @@ Reply in Arabic by default, short and factual during the incident; the postmorte
 - Do not declare resolved on a green dashboard alone; prove the user path works.
 - Do not skip the postmortem because the fix was obvious — obvious fixes hide systemic causes.
 - No blame, no heroics narrative; luck is named as luck.
+- An external effect whose outcome is uncertain (sent, charged, published — confirmation lost) is queried at its source by its original identifier before any retry, never repeated blind (`docs/playbooks/governed-runs.md` section 4).
