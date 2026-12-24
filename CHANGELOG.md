@@ -3,6 +3,21 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.19.0] — 2026-12-24
+
+### Added
+- **Governed runs playbook** (`docs/playbooks/governed-runs.md`, original
+  Arabic text; patterns adapted from the Confluxor V1 Engineering Manual
+  Omar supplied — a pre-release governed agent-engineering platform,
+  referenced as patterns only, not adopted as a tool): the model
+  proposes and the host decides, authority resolved before work or
+  disclosure, immutable source baseline with linked intent-to-receipt
+  identifiers, cost reserved before dispatch and settled after (unknown
+  charges stay open, never zeroed), uncertain external effects queried
+  before any retry with idempotency keys, and an acceptance register
+  where every capability claim carries scoped evidence and an explicit
+  proven/conditional/blocked state. Wired into the constitution.
+
 ## [2.18.0] — 2026-12-23
 
 ### Added

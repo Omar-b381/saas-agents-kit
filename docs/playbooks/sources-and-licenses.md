@@ -38,6 +38,7 @@
 | Category | Source | License | Adopt / Adapt / Reject | Mapping into this kit |
 |---|---|---|---|---|
 | Security standard | OWASP ASVS — https://owasp.org/www-project-application-security-verification-standard/ | UNVERIFIED (راجع صفحة المشروع؛ لا نسخ بنود حرفيًا) | Adapt: قائمة تحقق أمنية | tenancy-rls، webhooks، enforcement-ci |
+| Governed agent platform | Confluxor V1 Engineering Manual (21 Dec 2026, pre-release; supplied by Omar) | Private manual; no text copied | Adapt patterns only: host-decides authority, cost reservation/settlement, uncertain-effect recovery, acceptance register | governed-runs |
 | Reliability | Google SRE — https://sre.google/books/ | كتب/مواد بتراخيصها؛ لا نسخ | Adapt: SLO/error budget | enforcement-ci |
 | Delivery metrics | DORA — https://dora.dev/ | مواد بحثية؛ لا نسخ | Adapt: خمسة مقاييس قياسًا لا أهداف | enforcement-ci مع تحذير gaming |
 | Changelog | Keep a Changelog — https://keepachangelog.com/ | UNVERIFIED | Adapt: صيغة سجل تغييرات مقروء | Definition of Done وتوثيق |
