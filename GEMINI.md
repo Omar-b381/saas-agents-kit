@@ -5,6 +5,6 @@
 The project constitution is `AGENTS.md` — read and follow it in full; it outranks this file on any conflict. Project facts live in `PROJECT.md`.
 
 - Specialist roles: `.agents/agents/` (14 agents). Delegate by role; security/reviewer/qa stay read-only as their files state.
-- Skills: `.agents/skills/` (Agent Skills format). Skills are working aids and never override the human gates in `AGENTS.md`.
-- Slash workflows: `.agents/workflows/` (validate, onboard, new-feature, lite, bugfix, review, security-audit, design-review, converge, release, incident, debt, kpi, retro).
-- Playbooks: `docs/playbooks/`, surfaced as model-decision rules in `.agents/rules/`.
+- Skills: `.agents/skills/` (56 skills, Agent Skills format). Skills are working aids and never override the human gates in `AGENTS.md`.
+- Kit commands are skills, not workflows (legacy `.agents/workflows/` stopped working upstream on 2026-10-19): kit-bugfix, kit-converge, kit-debt, kit-design-review, kit-incident, kit-kpi, kit-lite, kit-new-feature, kit-onboard, kit-release, kit-retro, kit-review, kit-security-audit, kit-validate. Omar invokes one by mentioning its name (e.g. `kit-onboard` or `/onboard`) or describing the task. First step after install is always `kit-onboard`.
+- Playbooks: `docs/playbooks/`, surfaced as 15 model-decision rules in `.agents/rules/`.

@@ -1,4 +1,4 @@
-# SaaS Agents Kit v2.20 — نظام تشغيل هندسي لبناء SaaS
+# SaaS Agents Kit v2.21 — نظام تشغيل هندسي لبناء SaaS
 
 > **SaaS Engineering OS, not boilerplate.**
 > الحزمة دي مش قالب كود جاهز، ومش بديل عن قراراتك. دي طبقة عملية وقواعد ووكلاء وأوامر وكتب تشغيل (playbooks) بتخلي بناء منتج SaaS قابل للمراجعة والتحقق، خطوة بخطوة، وبوابات بشرية واضحة قبل أي قرار خطير.
@@ -182,6 +182,8 @@ python3 scripts/sync-copilot.py --link   # ربط الـskills بـsymlinks بد
 ```
 
 بيتولد: `.github/agents/*.agent.md` (14 وكيل)، `.github/prompts/*.prompt.md` (14 أمر بتتنادى بـ`/` في Copilot Chat)، `.github/skills/` (الـ56 skill بنفس صيغة Agent Skills)، و`.github/muse-instructions.md`. ما تعدّلش الملفات المتولدة بإيدك — عدّل `.claude/` وشغّل المزامنة.
+
+ولـAntigravity بيتولد: `.agents/agents/` (14 وكيل)، `.agents/skills/` (56 skill + 14 أمر كيت كمهارات `kit-*`، لأن الـworkflows القديمة اتوقفت في Antigravity من 19 أكتوبر 2026)، `.agents/rules/` (15 قاعدة playbooks)، و`GEMINI.md`. التفاصيل في `docs/ANTIGRAVITY-AR.md`.
 
 ---
 

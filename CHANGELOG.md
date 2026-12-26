@@ -3,6 +3,28 @@
 All notable changes to SaaS Agents Kit are documented here.
 Format follows Keep a Changelog; versions follow Semantic Versioning.
 
+## [2.21.0] — 2026-12-26
+
+### Changed
+- **Antigravity commands are skills now, not workflows.** Legacy
+  Markdown workflows (`.agents/workflows/`) were deprecated upstream
+  and stopped working on 2026-10-19, so `scripts/sync-antigravity.py`
+  now generates each of the 14 kit commands as a skill at
+  `.agents/skills/kit-<command>/SKILL.md` (valid `name`/`description`
+  frontmatter, steps, human gates, and output contract preserved
+  verbatim from `.claude/commands/`). The `kit-` prefix avoids name
+  collisions with regular skills (`security-audit` exists as both).
+  Invoke by mentioning `kit-onboard` / `/onboard` or describing the
+  task. Stale generated files are pruned on sync and reported as
+  drift under `--check`; `GEMINI.md` counts are now computed, not
+  hardcoded. Total Antigravity skills: 70 (56 skills + 14 commands).
+- **`docs/ANTIGRAVITY-AR.md` rewritten** with correct counts, install
+  steps, command-skill invocation, optional global install
+  (`~/.gemini/config/skills/`), rule limits (24,000-byte cap;
+  `AGENTS.md` is 17,011 bytes), and the honest note that the package
+  is machine-verified but not yet run inside Antigravity on Omar's
+  machine. Local build only — not published.
+
 ## [2.20.0] — 2026-12-24
 
 ### Added
